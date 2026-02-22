@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Dashboard - Mentorship Hub</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1CA7A6, #146C94);
+            color: white;
+            min-height: 100vh;
+        }
+
+        .dashboard {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 240px;
+            background: rgba(0, 0, 0, 0.2);
+            height: 100vh;
+            padding: 30px 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar h3 {
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 15px 0;
+            padding: 8px 10px;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .sidebar a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* Main Content */
+        .content {
+            flex: 1;
+            padding: 40px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .content h2 {
+            margin-bottom: 30px;
+        }
+
+        /* Engagement Box */
+        .engagement-box {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+            width: 300px;
+        }
+
+        .engagement-box h3 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        /* Request Cards */
+        .request-cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .request-card {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 15px;
+            width: 280px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s ease;
+        }
+
+        .request-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .request-card h4 {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: 10px;
+            transition: 0.3s ease;
+        }
+
+        .accept-btn {
+            background: white;
+            color: #146C94;
+        }
+
+        .accept-btn:hover {
+            background: #0f4c75;
+            color: white;
+        }
+
+        .reject-btn {
+            background: rgba(255,255,255,0.3);
+            color: white;
+        }
+
+        .reject-btn:hover {
+            background: rgba(255,0,0,0.7);
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .dashboard {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                height: auto;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>Alumni</h3>
+        <a href="#">Dashboard</a>
+        <a href="#">Incoming Requests</a>
+        <a href="#">My Sessions</a>
+        <a href="#">Profile</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <h2>Welcome Back 👋</h2>
+
+        <!-- Engagement Score -->
+        <div class="engagement-box">
+            <h3>Engagement Score: 92%</h3>
+            <p>Gold Mentor Badge 🏅</p>
+        </div>
+
+        <h2>Incoming Mentorship Requests</h2>
+
+        <div class="request-cards">
+
+            <div class="request-card">
+                <h4>Student: Ruchi</h4>
+                <p>Help Needed: Resume Review</p>
+                <p>Field: Software Development</p>
+
+                <button class="btn accept-btn">Accept</button>
+                <button class="btn reject-btn">Reject</button>
+            </div>
+
+            <div class="request-card">
+                <h4>Student: Aman</h4>
+                <p>Help Needed: Mock Interview</p>
+                <p>Field: Data Science</p>
+
+                <button class="btn accept-btn">Accept</button>
+                <button class="btn reject-btn">Reject</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
