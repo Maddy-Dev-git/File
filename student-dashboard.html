@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard - Mentorship Hub</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1CA7A6, #146C94);
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* Layout */
+        .dashboard {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 240px;
+            background: rgba(0, 0, 0, 0.2);
+            height: 100vh;
+            padding: 30px 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .sidebar h3 {
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 15px 0;
+            padding: 8px 10px;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .sidebar a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* Main Content */
+        .content {
+            flex: 1;
+            padding: 40px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .content h2 {
+            margin-bottom: 30px;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: 15px;
+            width: 220px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .stat-box h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        /* Mentor Cards */
+        .mentor-section {
+            margin-top: 50px;
+        }
+
+        .mentor-cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .mentor-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            width: 260px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s ease;
+        }
+
+        .mentor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .mentor-card h4 {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: none;
+            background: white;
+            color: #146C94;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #0f4c75;
+            color: white;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .dashboard {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                height: auto;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>Student</h3>
+        <a href="#">Dashboard</a>
+        <a href="#">Find Mentor</a>
+        <a href="#">My Requests</a>
+        <a href="#">Profile</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <h2>Welcome </h2>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-box">
+                <h3>2</h3>
+                <p>Requests Sent</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>1</h3>
+                <p>Active Mentorship</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>3</h3>
+                <p>Completed Sessions</p>
+            </div>
+        </div>
+
+        <!-- Mentor Section -->
+        <div class="mentor-section">
+            <h2>Recommended Mentors</h2>
+
+            <div class="mentor-cards">
+                <div class="mentor-card">
+                    <h4>Rahul Sharma</h4>
+                    <p>Software Engineer at Google</p>
+                    <p>Match: 85%</p>
+                    <button class="btn">Request Intro</button>
+                </div>
+
+                <div class="mentor-card">
+                    <h4>Priya Verma</h4>
+                    <p>Product Manager at Amazon</p>
+                    <p>Match: 78%</p>
+                    <button class="btn">Request Intro</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
